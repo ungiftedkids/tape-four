@@ -1,0 +1,1 @@
+-keep class hr.juso.tapefour.Native { *; }

@@ -1,0 +1,19 @@
+<resources>
+    <color name="body">#C6CDC3</color>
+    <style name="Deck" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/body</item>
+        <item name="android:statusBarColor">@color/body</item>
+        <item name="android:navigationBarColor">@color/body</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:colorAccent">#2F857F</item>
+    </style>
+    <style name="Sheet" parent="android:Theme.Material.Light.Dialog">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.InputMethod</item>
+        <item name="android:backgroundDimAmount">0.45</item>
+        <item name="android:colorAccent">#2F857F</item>
+    </style>
+</resources>
