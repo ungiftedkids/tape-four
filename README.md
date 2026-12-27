@@ -12,7 +12,8 @@ Plug the FM-1 in, press the red key, play. Then play over it, three more times.
 - The FM-1 plays through the phone, also when nothing is recorded, and with the screen off
 - Out as a 24-bit WAV of the mix, or a clean WAV of each track
 
-Android 10 or newer. The app is on [fresh's playground](https://ungiftedkids.github.io/#tape-four).
+Android 10 or newer. **[Get the app](https://github.com/ungiftedkids/tape-four/releases/latest)** ·
+**[Manual](docs/MANUAL.md)** · **[All of the playground](https://ungiftedkids.github.io/)**
 
 The FM-1 mixes everything the phone plays into it back into its own USB signal, so the phone never sends sound to the synth: listen on
 the phone's speaker or its headphones.
